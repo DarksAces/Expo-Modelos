@@ -2,7 +2,10 @@
 
 Notebooks prácticos e interactivos para probar **KNN**, **K-Means** y **Árboles de Decisión** con sliders, simuladores y mini-retos en vivo.  
 No necesitas instalar nada: ábrelos directamente en **Google Colab**.
+## 🔗 Recursos
 
+- 🧪 **TikTok Lab:** https://tiktok-lab.onrender.com
+  
 ## 📚 Notebooks del taller
 
 | # | Algoritmo | Temática | Abrir en Colab |
